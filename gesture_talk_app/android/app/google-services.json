@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "553047468524",
+    "firebase_url": "https://gesture-talk-abfb5-default-rtdb.firebaseio.com",
+    "project_id": "gesture-talk-abfb5",
+    "storage_bucket": "gesture-talk-abfb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553047468524:android:aaef20760a189100a438c9",
+        "android_client_info": {
+          "package_name": "com.company.gesturetalk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFrb5ZU6l7b1Vvc1i24_Qxs3ImphkswnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553047468524:android:1473e9d6c6e22068a438c9",
+        "android_client_info": {
+          "package_name": "com.example.gesture_talk_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFrb5ZU6l7b1Vvc1i24_Qxs3ImphkswnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
